@@ -1,7 +1,19 @@
 # InternalLinkMovementMethod
+
 LinkMovementMethod that allows for custom overrides
 
-[![Build Status](https://travis-ci.org/Commit451/InternalLinkMovementMethod.svg?branch=master)](https://travis-ci.org/Commit451/InternalLinkMovementMethod) [![](https://jitpack.io/v/Commit451/InternalLinkMovementMethod.svg)](https://jitpack.io/#Commit451/InternalLinkMovementMethod)
+[![Build](https://github.com/Commit451/InternalLinkMovementMethod/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/InternalLinkMovementMethod/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/internallinkmovementmethod.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/internallinkmovementmethod)
+
+## Dependency
+
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
+dependencies {
+    implementation("com.commit451:internallinkmovementmethod:2.0.1")
+}
+```
 
 # Usage
 
